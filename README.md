@@ -32,7 +32,7 @@ A small **interactive Order-to-Delivery** demo built with **Streamlit**. It simu
 
 - Python
 - Streamlit
-- Pandas
+
 
 ---
 
@@ -41,7 +41,7 @@ A small **interactive Order-to-Delivery** demo built with **Streamlit**. It simu
 ### 1) Install dependencies
 
 ```bash
-pip install streamlit pandas
+pip install streamlit 
 ```
 
 ### 2) Run the app
